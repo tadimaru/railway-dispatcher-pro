@@ -178,6 +178,8 @@
     font-family:"Segoe UI",system-ui,sans-serif;letter-spacing:.08em;
   }
   .hero-news:hover{border-color:rgba(255,255,255,.5)}
+  .hero-news.notice b{background:#e0a020;color:#111}
+  .hero-notices{display:flex;flex-direction:column;align-items:flex-start;gap:0}
   .hero .eyebrow{
     color:#6fe0ef;letter-spacing:.3em;
     text-shadow:0 1px 3px rgba(0,0,0,.9),0 2px 14px rgba(0,0,0,.8);
@@ -564,7 +566,10 @@
   <img class="hero-img" src="../assets/img/hero.jpg" alt="노선 전체를 내려다보는 CTC 화면">
   <div class="hero-shade"></div>
   <div class="wrap hero-content">
-    <a class="hero-news" href="dlc-niigata/"><b>NEW</b>DLC '니가타 지방철도' 출시 — 열차 병결·분리 등장</a>
+    <div class="hero-notices">
+    <a class="hero-news notice" href="https://tadimaru.com/news/2026-12-05-pro-startup-error/" lang="en"><b>NOTICE</b>The game may not launch on some Windows 11 PCs — apology and workaround (Japanese)</a>
+      <a class="hero-news" href="dlc-niigata/"><b>NEW</b>DLC '니가타 지방철도' 출시 — 열차 병결·분리 등장</a>
+    </div>
     <p class="eyebrow">Railway Dispatcher Pro — Official Site</p>
     <h1>역을 다루는 일에서,<br>노선을 총괄하는 일로.</h1>
     <p class="lead">당신은 관제사입니다. 노선 전체를 내려다보는 관제석에 앉아 수십 편의 열차를 정시에 달리게 하십시오. 흐트러진 운행표를 당신의 지령으로 되찾으십시오.</p>

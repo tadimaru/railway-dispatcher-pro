@@ -178,6 +178,8 @@
     font-family:"Segoe UI",system-ui,sans-serif;letter-spacing:.08em;
   }
   .hero-news:hover{border-color:rgba(255,255,255,.5)}
+  .hero-news.notice b{background:#e0a020;color:#111}
+  .hero-notices{display:flex;flex-direction:column;align-items:flex-start;gap:0}
   .hero .eyebrow{
     color:#6fe0ef;letter-spacing:.3em;
     text-shadow:0 1px 3px rgba(0,0,0,.9),0 2px 14px rgba(0,0,0,.8);
@@ -564,7 +566,10 @@
   <img class="hero-img" src="../assets/img/hero.jpg" alt="CTC-Übersicht mit Blick über die gesamte Strecke">
   <div class="hero-shade"></div>
   <div class="wrap hero-content">
-    <a class="hero-news" href="dlc-niigata/"><b>NEW</b>DLC „Niigata Chiho Railway“ jetzt erhältlich – mit Vereinigen und Trennen von Zügen</a>
+    <div class="hero-notices">
+    <a class="hero-news notice" href="https://tadimaru.com/news/2026-12-05-pro-startup-error/" lang="en"><b>NOTICE</b>The game may not launch on some Windows 11 PCs — apology and workaround (Japanese)</a>
+      <a class="hero-news" href="dlc-niigata/"><b>NEW</b>DLC „Niigata Chiho Railway“ jetzt erhältlich – mit Vereinigen und Trennen von Zügen</a>
+    </div>
     <p class="eyebrow">Railway Dispatcher Pro — Official Site</p>
     <h1>Vom Bahnhof<br>zur ganzen Strecke.</h1>
     <p class="lead">Sie sind der Disponent. Von einem Arbeitsplatz mit Blick über die gesamte Strecke aus halten Sie Dutzende Züge pünktlich. Bringen Sie den aus dem Takt geratenen Fahrplan mit Ihren Weisungen wieder in Ordnung.</p>

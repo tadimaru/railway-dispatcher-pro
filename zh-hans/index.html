@@ -177,6 +177,8 @@
     font-family:"Segoe UI",system-ui,sans-serif;letter-spacing:.08em;
   }
   .hero-news:hover{border-color:rgba(255,255,255,.5)}
+  .hero-news.notice b{background:#e0a020;color:#111}
+  .hero-notices{display:flex;flex-direction:column;align-items:flex-start;gap:0}
   .hero .eyebrow{
     color:#6fe0ef;letter-spacing:.3em;
     text-shadow:0 1px 3px rgba(0,0,0,.9),0 2px 14px rgba(0,0,0,.8);
@@ -563,7 +565,10 @@
   <img class="hero-img" src="../assets/img/hero.jpg" alt="俯瞰全线的 CTC 画面">
   <div class="hero-shade"></div>
   <div class="wrap hero-content">
-    <a class="hero-news" href="dlc-niigata/"><b>NEW</b>DLC“新潟地方铁道”现已上线 — 列车并结与摘解登场</a>
+    <div class="hero-notices">
+    <a class="hero-news notice" href="https://tadimaru.com/news/2026-12-05-pro-startup-error/" lang="en"><b>NOTICE</b>The game may not launch on some Windows 11 PCs — apology and workaround (Japanese)</a>
+      <a class="hero-news" href="dlc-niigata/"><b>NEW</b>DLC“新潟地方铁道”现已上线 — 列车并结与摘解登场</a>
+    </div>
     <p class="eyebrow">Railway Dispatcher Pro — Official Site</p>
     <h1>从操作一个车站，<br>到统筹整条线路。</h1>
     <p class="lead">你就是行车调度员。坐在俯瞰全线的调度台前，让几十列列车准点运行。被打乱的运行图，就靠你的调度夺回秩序。</p>
